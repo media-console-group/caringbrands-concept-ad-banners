@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="ad.size" content="width=300,height=600">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta name="viewport" content="width=300,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Caring Brands, Inc. — Investor Relations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;family=Azeret+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  Caring Brands, Inc. — IR display banner, 300x600 — Concept A: Photo / Dark.
+  Promotes: https://media-console-group.github.io/caringbrands-ir-concept/
+  Full-bleed real photography per slide (Ken Burns zoom + scrims), a
+  floating stat chip, persistent logo/ticker chrome, stat row + CTA +
+  forward-looking-statements line. Concept C is generated from this file
+  (scripts/build_concept_c.py), so re-run that after every edit here.
+  Every slide's copy and stat must come from the live IR site.
+-->
+
+<div id="banner" aria-label="Caring Brands, Inc. investor relations advertisement">
+
+  <div id="slides">
+    <!-- Slide 1: Overview -->
+    <section class="slide" data-index="0">
+      <img class="slide-bg s1" src="assets/slide-1.jpg" alt="The Caring Brands enzyme-cycle mark, from the company's IR page">
+      <div class="slide-scrim-top"></div>
+      <div class="slide-scrim-bottom"></div>
+      <div class="slide-copy">
+        <div class="mid-chip">
+          <span class="chip-num">5 <em>patents</em></span>
+          <span class="chip-label">Issued in the U.S., across<br>two flagship products</span>
+        </div>
+        <div class="copy-bottom">
+          <div class="kicker">Caring Brands &middot; Nasdaq: CABR</div>
+          <h1>Patented care<br>for skin<br><em>and hair.</em></h1>
+          <p>Hair Enzyme Booster and Photocil, built on a licensing-led strategy.</p>
+        </div>
+      </div>
+    </section>
+    <!-- Slide 2: Product -->
+    <section class="slide" data-index="1">
+      <img class="slide-bg s2" src="assets/slide-2.jpg" alt="Hair Enzyme Booster bottle, product rendering from caringbrands.com">
+      <div class="slide-scrim-top"></div>
+      <div class="slide-scrim-bottom"></div>
+      <div class="slide-copy">
+        <div class="mid-chip">
+          <span class="chip-num">4 <em>patents</em></span>
+          <span class="chip-label">Protect Hair Enzyme Booster,<br>two granted Jan 2026</span>
+        </div>
+        <div class="copy-bottom">
+          <div class="kicker">Hair Enzyme Booster</div>
+          <h1>Built to help<br>minoxidil work<br><em>for more people.</em></h1>
+          <p>Designed for use alongside topical minoxidil, per the company.</p>
+        </div>
+      </div>
+    </section>
+    <!-- Slide 3: Science -->
+    <section class="slide" data-index="2">
+      <img class="slide-bg s3" src="assets/slide-3.jpg" alt="Two rings comparing average follicle enzyme activity before and after 14 days">
+      <div class="slide-scrim-top"></div>
+      <div class="slide-scrim-bottom"></div>
+      <div class="slide-copy">
+        <div class="mid-chip">
+          <span class="chip-num">+124<em>%</em></span>
+          <span class="chip-label">Follicle SULT1A1 enzyme<br>activity, 14 days</span>
+        </div>
+        <div class="copy-bottom">
+          <div class="kicker">The science &middot; SULT1A1</div>
+          <h1>Enzyme activity<br>more than<br><em>doubled.</em></h1>
+          <p>19 patients, 2020 study. Measures enzyme activity, not hair regrowth.</p>
+        </div>
+      </div>
+    </section>
+    <!-- Slide 4: Licensing -->
+    <section class="slide" data-index="3">
+      <img class="slide-bg s4" src="assets/slide-4.jpg" alt="Licensed territories drawn around the Caring Brands mark">
+      <div class="slide-scrim-top"></div>
+      <div class="slide-scrim-bottom"></div>
+      <div class="slide-copy">
+        <div class="mid-chip">
+          <span class="chip-num">6 <em>markets</em></span>
+          <span class="chip-label">Licensed abroad through<br>SCPL and Taisho</span>
+        </div>
+        <div class="copy-bottom">
+          <div class="kicker">Licensing &middot; In market abroad</div>
+          <h1>Licensed.<br>Already sold<br><em>abroad.</em></h1>
+          <p>Photocil is sold in India as Photofirst. 5-year SCPL licence signed May 2026.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Persistent chrome — sits above the rotating slides -->
+  <header id="top-bar" class="reveal" data-delay="0">
+    <div id="logo"><img class="lockup" src="assets/logo-white.png" alt="Caring Brands" width="111" height="32"></div>
+    <div id="eyebrow">NASDAQ:&nbsp;CABR<br>INVESTOR&nbsp;RELATIONS</div>
+  </header>
+
+  <button type="button" class="nav-arrow" id="arrow-prev" aria-label="Previous slide">
+    <svg viewBox="0 0 16 16"><path d="M10 3 6 8l4 5" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button type="button" class="nav-arrow" id="arrow-next" aria-label="Next slide">
+    <svg viewBox="0 0 16 16"><path d="M6 3l4 5-4 5" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div id="bottom-fixed" class="reveal" data-delay="4">
+    <div id="dots" role="tablist" aria-label="Slide selector">
+      <button class="dot active" data-index="0" aria-label="Slide 1: Overview"></button>
+      <button class="dot" data-index="1" aria-label="Slide 2: Market proof"></button>
+      <button class="dot" data-index="2" aria-label="Slide 3: Platform"></button>
+      <button class="dot" data-index="3" aria-label="Slide 4: Strategic position"></button>
+    </div>
+
+    <div id="stat-row">
+      <div class="stat">
+        <span class="stat-num">2 <em>flagships</em></span>
+        <span class="stat-label">Hair Booster &middot; Photocil</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat">
+        <span class="stat-num">5<em>-year</em></span>
+        <span class="stat-label">SCPL licence, May 2026</span>
+      </div>
+    </div>
+
+    <a href="#" id="cta">
+      <span>Explore Caring Brands IR</span>
+      <svg viewBox="0 0 16 16" id="cta-arrow" aria-hidden="true"><path d="M4 8h8M8 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+    <p id="disclosure">Study: 19 patients, 14 days; enzyme activity, not hair growth. Forward-looking statements, including licensing and product launches; see SEC filings for risk factors.</p>
+  </div>
+
+  <!-- Standard HTML5-ad click-tag plumbing -->
+  <div id="click-tag-wrapper"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

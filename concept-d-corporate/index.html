@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="ad.size" content="width=300,height=600">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta name="viewport" content="width=300,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Caring Brands, Inc. — Investor Relations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;family=Inria+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  Caring Brands, Inc. — IR display banner, 300x600 — Concept D: Corporate site / brand-native.
+  Promotes: https://media-console-group.github.io/caringbrands-ir-concept/
+  Styled from the company's own CORPORATE website (https://caringbrands.com/), not the IR
+  landing page that Concepts A-C are built from: its white header + logo
+  lockup, heading/body fonts, palette, accent underline bars, button style
+  and footer strip. "Homepage in miniature": each slide is one module of the
+  corporate homepage, alternating photo and light grounds. Caring Brands' build uses: 1 hero -> 2 card + bottle -> 3 research card -> 4 products band.
+  Module classes (m-hero / m-stats / m-split / m-band) and the shared parts
+  (d-stat, d-list, d-arrows) live in style.css; every colour is a :root token
+  filled from brand.json "corp". Caring Brands' build: dropper hero + tiles, white card + bottle, research card, sage products band. Photos are the site's own photography, cropped into assets/;
+  assets/logo.svg is the site's own logo file. Every claim comes from the
+  project fact sheet (.tmp/facts.md).
+-->
+
+<div id="banner" aria-label="Caring Brands, Inc. investor relations advertisement">
+
+  <div id="slides">
+
+    <!-- Slide 1: Overview -->
+    <section class="slide c-hero" data-index="0">
+      <!-- Module: homepage hero (dropper photo, white Bebas headline) + the three sage tiles below it.
+           Facts: Dec 7, 2026 release (company description); Aug 6, 2026 release (patents); Jun 1, 2026 release. -->
+      <img class="d-photo" src="assets/hero.jpg" alt="Illustrative image from caringbrands.com: a hand holding a dropper">
+      <div class="c-shade"></div>
+      <h2 class="c-h1">Patented care for <span>skin and hair</span></h2>
+      <div class="c-tiles">
+        <div class="c-tile"><p>Research</p><h3>Clinically validated, per the company</h3></div>
+        <div class="c-tile"><p>Patents</p><h3>5 issued in the U.S.</h3></div>
+        <div class="c-tile"><p>Licensing</p><h3>In market abroad</h3></div>
+      </div>
+    </section>
+
+    <!-- Slide 2: Hair Enzyme Booster -->
+    <section class="slide c-white" data-index="1">
+      <!-- Module: homepage "Health and Wellness" white card beside the bottle rendering.
+           Facts: Jun 1, 2026 release (SULT1A1); Aug 6 and Feb 3, 2026 releases (patents). -->
+      <img class="c-bottle" src="assets/bottle.jpg" alt="Hair Enzyme Booster bottle, rendering from caringbrands.com">
+      <div class="c-card">
+        <p class="c-eye">Hair Enzyme Booster</p>
+        <h2>Built to help minoxidil work for more people</h2>
+        <p>Minoxidil works once the scalp&rsquo;s SULT1A1 enzyme converts it. The booster is a patented topical designed to raise SULT1A1, for use alongside topical minoxidil.</p>
+        <p class="c-fact"><b>4</b> issued U.S. patents, two granted January 2026</p>
+      </div>
+    </section>
+
+    <!-- Slide 3: The science -->
+    <section class="slide c-white c-sci" data-index="2">
+      <!-- Module: the site's white card (Our Science / Clinical Research) with a sage rule.
+           Facts: 10-K FY2025 (2020 SULT1A1 study). -->
+      <div class="c-card c-wide">
+        <p class="c-eye">Clinical research</p>
+        <h2>Enzyme activity more than doubled in 14 days</h2>
+        <svg class="c-rings" viewBox="0 0 240 90" aria-hidden="true"><circle cx="60" cy="45" r="34" fill="none" stroke="#e7eedf" stroke-width="9"/><circle cx="60" cy="45" r="34" fill="none" stroke="#96a487" stroke-width="9" stroke-dasharray="78.5 213.6" transform="rotate(-90 60 45)"/><circle cx="180" cy="45" r="34" fill="none" stroke="#e7eedf" stroke-width="9"/><circle cx="180" cy="45" r="34" fill="none" stroke="#7ca253" stroke-width="9" stroke-dasharray="176.1 213.6" transform="rotate(-90 180 45)"/><text x="60" y="49" text-anchor="middle">0.2206</text><text x="180" y="49" text-anchor="middle">0.4946</text></svg>
+        <div class="c-lbl"><span>Before</span><span>After 14 days</span></div>
+        <p>Average follicle SULT1A1 activity rose 124% (p&lt;0.03) in a 2020 study of 19 patients using the booster twice daily. No adverse events were reported.</p>
+        <p class="c-note">The study measured enzyme activity, not hair regrowth.</p>
+      </div>
+    </section>
+
+    <!-- Slide 4: Products -->
+    <section class="slide c-sage" data-index="3">
+      <!-- Module: homepage "Products with purpose" sage band with the triangle list.
+           Facts: Jun 1, 2026 release; 10-K FY2025; Jan 5, 2026 release (Emesyl). -->
+      <p class="c-eye2">Scientifically backed</p>
+      <h2 class="c-band-h">Products with purpose</h2>
+      <ul class="c-list">
+        <li><span class="c-tri"></span><span><b>Photocil</b>: psoriasis and vitiligo. Sold in India as Photofirst</span></li>
+        <li><span class="c-tri"></span><span><b>Hair Enzyme Booster</b>: licensed in Japan (Taisho) and, with Photocil, across five territories (SCPL)</span></li>
+        <li><span class="c-tri"></span><span><b>CB-101</b>: eczema, in development</span></li>
+        <li><span class="c-tri"></span><span><b>NoStingz</b>: jellyfish-sting sunscreen, being reformulated</span></li>
+        <li><span class="c-tri"></span><span><b>Emesyl</b>: nausea, exclusive worldwide licence</span></li>
+      </ul>
+    </section>
+  </div>
+
+  <!-- Persistent chrome — the corporate site's header, never rotates -->
+  <header id="top-bar" class="reveal" data-delay="0">
+    <img id="logo" src="assets/logo.png" alt="Caring Brands, Inc." width="104" height="30">
+    <span id="ticker">NASDAQ:&nbsp;CABR</span>
+  </header>
+
+  <!-- Slider controls: round navy buttons, like the homepage slider's pause control -->
+  <button type="button" class="nav-arrow" id="arrow-prev" aria-label="Previous slide">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 6 8l4 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button type="button" class="nav-arrow" id="arrow-next" aria-label="Next slide">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l4 5-4 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div id="bottom-fixed" class="reveal" data-delay="4">
+    <div id="dots" role="tablist" aria-label="Slide selector">
+      <button class="dot active" data-index="0" aria-label="Slide 1: Overview"></button>
+      <button class="dot" data-index="1" aria-label="Slide 2: Hair Enzyme Booster"></button>
+      <button class="dot" data-index="2" aria-label="Slide 3: The science"></button>
+      <button class="dot" data-index="3" aria-label="Slide 4: Products"></button>
+    </div>
+
+    <!-- The corporate site's .btn: radius/gradient border from brand.json corp, arrow after the label -->
+    <a href="#" id="cta">
+      <span>Investor Overview</span>
+      <svg id="cta-arrow" viewBox="0 0 24 25" aria-hidden="true"><path d="M12 4.18066L10.585 5.59566L16.17 11.1807H4V13.1807H16.17L10.585 18.7657L12 20.1807L20 12.1807L12 4.18066Z"/></svg>
+    </a>
+
+    <!-- The corporate site's footer strip, carrying the required forward-looking-statements line -->
+    <p id="fls"><span>Study: 19 patients, 14 days; enzyme activity, not hair growth. Forward-looking statements, including licensing and launches; see SEC filings for risk factors.</span></p>
+  </div>
+
+  <!-- Standard HTML5-ad click-tag plumbing -->
+  <div id="click-tag-wrapper"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
